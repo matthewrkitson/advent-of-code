@@ -11,11 +11,9 @@ public class Day2
         
         // You have a problem.
         // You try to solve it with regular expressions...
-        var anchoredRegex = program.Select(c => $"[^{c}]*{c}").Aggregate("^", (x, y) => x + y);
-        // var regex = string.Join("", foo);
-        // var anchoredRegex = $"^{regex}";
+        var regex = program.Select(c => $"[^{c}]*{c}").Aggregate("^", (x, y) => x + y);
         var input = string.Join("", Enumerable.Repeat("roygbv", program.Length));
-        var result = Regex.Match(input, anchoredRegex);
+        var result = Regex.Match(input, regex);
         Console.WriteLine(result.Length - 1);
 
         // Alternative (arguably much better) solution.
@@ -35,7 +33,8 @@ public class Day2
         foreach(var instruction in program.Select(Numerify))
         {
             // We always move at least one step, and then we move the rest of the distance modulo 6.
-            // This allows us to move six spaces if we're on a 'r' and the next instruction is also an 'r'.
+            // This allows us to move six spaces if we're on a 'r' and the next instruction is also an 'r'
+            // rather than moving zero spaces (which is what the modulo arithemtic would usually do).
             distance += 1 + (6 + instruction - (position + 1)) % 6;
             position = instruction;
         }
