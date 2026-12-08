@@ -4,3 +4,4 @@ Console.WriteLine("Hello, World!");
 Day1.Solution();
 Day2.Solution();
 Day3.Solution();
+Day4.Solution();
