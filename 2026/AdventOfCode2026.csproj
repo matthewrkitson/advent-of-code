@@ -10,5 +10,10 @@
     <None Update="day3.txt">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
+    <None Update="day4.txt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="morelinq" Version="4.4.0" />
   </ItemGroup>
 </Project>
