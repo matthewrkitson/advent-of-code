@@ -24,7 +24,7 @@ public class Day3
                         map[y][x + s] == '#' &&
                         map[y + s][x + s] == '#')
                     {
-                        Console.WriteLine($"Found a square at ({x}, {y}) with side length {s}");
+                        // Console.WriteLine($"Found a square at ({x}, {y}) with side length {s}");
                         squares++;
                     }
                 }
@@ -46,7 +46,7 @@ public class Day3
                     {
                         if (SquareAt(perimeter, s, pos))
                         {
-                            Console.WriteLine($"Found a square at ({x}, {y}) with side length {s}");
+                            // Console.WriteLine($"Found a square at ({x}, {y}) with side length {s}");
                             squares++;
                         }
                     }

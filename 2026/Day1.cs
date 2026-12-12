@@ -24,5 +24,6 @@ public class Day1
             .Take(3)
             .Aggregate(1, (x, y) => x * y);
 
-        Console.WriteLine($"Result: {result2}");    }
+        Console.WriteLine($"Result: {result2}");
+    }
 }
