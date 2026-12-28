@@ -6,3 +6,4 @@ Day5.Solution();
 Day6.Solution();
 Day7.Solution();
 Day8.Solution();
+Day9.Solution();
